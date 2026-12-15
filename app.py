@@ -12,8 +12,8 @@ from openpyxl.worksheet.page import PageMargins
 # =========================================================
 #  CONFIGURATION DE LA PAGE
 # =========================================================
-st.set_page_config(page_title="Caisse Dispro", page_icon="🧾", layout="wide")
-st.title("🧾 Feuille de caisse — Dispro Irrigation")
+st.set_page_config(page_title="Caisse 3 - Dispro", page_icon="🧾", layout="wide")
+st.title("🧾 Feuille de caisse — Dispro Irrigation (Caisse 3)")
 st.caption("Déposez vos PDF de factures et d'avoirs. Le fichier Excel est généré automatiquement.")
 
 # =========================================================
